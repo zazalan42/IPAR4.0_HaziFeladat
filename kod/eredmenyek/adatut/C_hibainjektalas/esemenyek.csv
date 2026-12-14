@@ -1,0 +1,14 @@
+gep,esemeny,t_sim_s,reszlet
+?,SEMAHIBA,,nem JSON: Expecting value: line 1 column 1 (char 0)
+?,SEMAHIBA,,hiányzó mező: t_sim_s; hiányzó mező: t_pub_ns; hiányzó mező: egyseg; hiányzó mező: sav_hz; hiányzó mező: fs_hz; hiányzó mező: periodus_s; hiányzó mező: U95; hiányzó mező: allapot
+?,SEMAHIBA,,OK állapotban érvénytelen érték
+M03,ERZEKELO_HIBA,1036800.0,
+M03,ERZEKELO_RENDBEN,1080000.0,
+M04,ADATKIESES,1295400.0,0.1 s óta nincs adat
+M06,LEALLT,1344000.0,"C/D zónahatár (7,1 mm/s)"
+M04,HELYREALLT,1382400.0,kimaradt minták: 144
+M01,LEALLT,1983600.0,"C/D zónahatár (7,1 mm/s)"
+M03,LEALLT,2031000.0,"C/D zónahatár (7,1 mm/s)"
+M05,LEALLT,2057400.0,"C/D zónahatár (7,1 mm/s)"
+M02,LEALLT,2100600.0,"C/D zónahatár (7,1 mm/s)"
+M04,LEALLT,2378400.0,"C/D zónahatár (7,1 mm/s)"

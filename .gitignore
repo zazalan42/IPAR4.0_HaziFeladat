@@ -1,0 +1,14 @@
+# a tanszéki bemeneti anyagok (követelmények, témaajánlatok, sablonok) – nem publikusak
+forrás/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# a dolgozatépítő ideiglenes mappája
+dolgozat/eszkozok/_epites/
+
+# Word zárolófájlok
+~$*

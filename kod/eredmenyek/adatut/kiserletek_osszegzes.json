@@ -1,0 +1,536 @@
+{
+  "A_alap": {
+    "parameterek": {
+      "fix": 2.8,
+      "iso_alap": 0.7,
+      "ewma": 40.0
+    },
+    "qos": 1,
+    "semahibak": 0,
+    "fogadott": 19825,
+    "elveszett": 0,
+    "kesleltetes_ms": {
+      "p50": 0.7068,
+      "p95": 1.1009799999999998,
+      "p99": 1.2019519999999997,
+      "max": 10.6178,
+      "atlag": 0.6786655838587642
+    },
+    "feldolgozas_ms": {
+      "p50": 0.17520000000000002,
+      "p99": 0.3231080000000002,
+      "max": 0.3551
+    },
+    "gepek": {
+      "M01": {
+        "fogadott": 3306,
+        "elveszett": 0,
+        "ervenytelen_ertek": 0,
+        "t_leallas_s": 1983600.0,
+        "elorejelzes_h": {
+          "fix": 29.33,
+          "iso_alap": 42.67,
+          "ewma": 45.17
+        },
+        "teves_riasztas": {
+          "fix": 0,
+          "iso_alap": 1,
+          "ewma": 0
+        }
+      },
+      "M02": {
+        "fogadott": 3501,
+        "elveszett": 0,
+        "ervenytelen_ertek": 0,
+        "t_leallas_s": 2100600.0,
+        "elorejelzes_h": {
+          "fix": 25.5,
+          "iso_alap": 49.33,
+          "ewma": 47.0
+        },
+        "teves_riasztas": {
+          "fix": 1,
+          "iso_alap": 1,
+          "ewma": 0
+        }
+      },
+      "M03": {
+        "fogadott": 3385,
+        "elveszett": 0,
+        "ervenytelen_ertek": 0,
+        "t_leallas_s": 2031000.0,
+        "elorejelzes_h": {
+          "fix": 46.67,
+          "iso_alap": 53.83,
+          "ewma": 53.67
+        },
+        "teves_riasztas": {
+          "fix": 0,
+          "iso_alap": 2,
+          "ewma": 0
+        }
+      },
+      "M04": {
+        "fogadott": 3964,
+        "elveszett": 0,
+        "ervenytelen_ertek": 0,
+        "t_leallas_s": 2378400.0,
+        "elorejelzes_h": {
+          "fix": 30.5,
+          "iso_alap": 54.33,
+          "ewma": 63.5
+        },
+        "teves_riasztas": {
+          "fix": 0,
+          "iso_alap": 1,
+          "ewma": 0
+        }
+      },
+      "M05": {
+        "fogadott": 3429,
+        "elveszett": 0,
+        "ervenytelen_ertek": 0,
+        "t_leallas_s": 2057400.0,
+        "elorejelzes_h": {
+          "fix": 51.17,
+          "iso_alap": 64.83,
+          "ewma": 76.0
+        },
+        "teves_riasztas": {
+          "fix": 0,
+          "iso_alap": 0,
+          "ewma": 0
+        }
+      },
+      "M06": {
+        "fogadott": 2240,
+        "elveszett": 0,
+        "ervenytelen_ertek": 0,
+        "t_leallas_s": 1344000.0,
+        "elorejelzes_h": {
+          "fix": 22.0,
+          "iso_alap": 24.67,
+          "ewma": 16.33
+        },
+        "teves_riasztas": {
+          "fix": 1,
+          "iso_alap": 0,
+          "ewma": 0
+        }
+      }
+    },
+    "referencia": {
+      "referencia_esemeny": 32,
+      "feliratkozo_esemeny": 32,
+      "csak_referenciaban": [],
+      "csak_feliratkozonal": [],
+      "egyezik": true
+    }
+  },
+  "B_vesztes": {
+    "parameterek": {
+      "fix": 2.8,
+      "iso_alap": 0.7,
+      "ewma": 40.0
+    },
+    "qos": 0,
+    "semahibak": 0,
+    "fogadott": 18842,
+    "elveszett": 981,
+    "kesleltetes_ms": {
+      "p50": 0.54075,
+      "p95": 0.8474950000000001,
+      "p99": 1.051749,
+      "max": 5.1878,
+      "atlag": 0.5380081997664792
+    },
+    "feldolgozas_ms": {
+      "p50": 0.15560000000000002,
+      "p99": 0.2802570000000001,
+      "max": 0.3005
+    },
+    "gepek": {
+      "M01": {
+        "fogadott": 3137,
+        "elveszett": 169,
+        "ervenytelen_ertek": 0,
+        "t_leallas_s": 1983600.0,
+        "elorejelzes_h": {
+          "fix": 29.33,
+          "iso_alap": 42.67,
+          "ewma": 44.17
+        },
+        "teves_riasztas": {
+          "fix": 0,
+          "iso_alap": 1,
+          "ewma": 0
+        }
+      },
+      "M02": {
+        "fogadott": 3322,
+        "elveszett": 179,
+        "ervenytelen_ertek": 0,
+        "t_leallas_s": 2100600.0,
+        "elorejelzes_h": {
+          "fix": 25.5,
+          "iso_alap": 49.33,
+          "ewma": 46.33
+        },
+        "teves_riasztas": {
+          "fix": 1,
+          "iso_alap": 1,
+          "ewma": 0
+        }
+      },
+      "M03": {
+        "fogadott": 3202,
+        "elveszett": 183,
+        "ervenytelen_ertek": 0,
+        "t_leallas_s": 2031000.0,
+        "elorejelzes_h": {
+          "fix": 46.67,
+          "iso_alap": 53.83,
+          "ewma": 52.17
+        },
+        "teves_riasztas": {
+          "fix": 0,
+          "iso_alap": 2,
+          "ewma": 0
+        }
+      },
+      "M04": {
+        "fogadott": 3784,
+        "elveszett": 179,
+        "ervenytelen_ertek": 0,
+        "t_leallas_s": 2378400.0,
+        "elorejelzes_h": {
+          "fix": 30.5,
+          "iso_alap": 54.33,
+          "ewma": 59.5
+        },
+        "teves_riasztas": {
+          "fix": 0,
+          "iso_alap": 1,
+          "ewma": 0
+        }
+      },
+      "M05": {
+        "fogadott": 3270,
+        "elveszett": 159,
+        "ervenytelen_ertek": 0,
+        "t_leallas_s": 2057400.0,
+        "elorejelzes_h": {
+          "fix": 51.17,
+          "iso_alap": 63.5,
+          "ewma": 72.5
+        },
+        "teves_riasztas": {
+          "fix": 0,
+          "iso_alap": 0,
+          "ewma": 0
+        }
+      },
+      "M06": {
+        "fogadott": 2127,
+        "elveszett": 112,
+        "ervenytelen_ertek": 0,
+        "t_leallas_s": 1344000.0,
+        "elorejelzes_h": {
+          "fix": 22.0,
+          "iso_alap": 24.67,
+          "ewma": 15.17
+        },
+        "teves_riasztas": {
+          "fix": 1,
+          "iso_alap": 0,
+          "ewma": 0
+        }
+      }
+    },
+    "referencia": {
+      "referencia_esemeny": 32,
+      "feliratkozo_esemeny": 32,
+      "csak_referenciaban": [],
+      "csak_feliratkozonal": [],
+      "egyezik": true
+    }
+  },
+  "C_hibainjektalas": {
+    "parameterek": {
+      "fix": 2.8,
+      "iso_alap": 0.7,
+      "ewma": 40.0
+    },
+    "qos": 1,
+    "semahibak": 3,
+    "fogadott": 19681,
+    "elveszett": 144,
+    "kesleltetes_ms": {
+      "p50": 0.7786,
+      "p95": 1.2595,
+      "p99": 1.4860800000000007,
+      "max": 10.4175,
+      "atlag": 0.7783590874447437
+    },
+    "feldolgozas_ms": {
+      "p50": 0.16649999999999998,
+      "p99": 0.36255700000000013,
+      "max": 0.3859
+    },
+    "gepek": {
+      "M01": {
+        "fogadott": 3306,
+        "elveszett": 0,
+        "ervenytelen_ertek": 0,
+        "t_leallas_s": 1983600.0,
+        "elorejelzes_h": {
+          "fix": 29.33,
+          "iso_alap": 42.67,
+          "ewma": 45.17
+        },
+        "teves_riasztas": {
+          "fix": 0,
+          "iso_alap": 1,
+          "ewma": 0
+        }
+      },
+      "M02": {
+        "fogadott": 3501,
+        "elveszett": 0,
+        "ervenytelen_ertek": 0,
+        "t_leallas_s": 2100600.0,
+        "elorejelzes_h": {
+          "fix": 25.5,
+          "iso_alap": 49.33,
+          "ewma": 47.0
+        },
+        "teves_riasztas": {
+          "fix": 1,
+          "iso_alap": 1,
+          "ewma": 0
+        }
+      },
+      "M03": {
+        "fogadott": 3385,
+        "elveszett": 0,
+        "ervenytelen_ertek": 72,
+        "t_leallas_s": 2031000.0,
+        "elorejelzes_h": {
+          "fix": 46.67,
+          "iso_alap": 53.83,
+          "ewma": 53.67
+        },
+        "teves_riasztas": {
+          "fix": 0,
+          "iso_alap": 2,
+          "ewma": 0
+        }
+      },
+      "M04": {
+        "fogadott": 3820,
+        "elveszett": 144,
+        "ervenytelen_ertek": 0,
+        "t_leallas_s": 2378400.0,
+        "elorejelzes_h": {
+          "fix": 30.5,
+          "iso_alap": 54.33,
+          "ewma": 63.5
+        },
+        "teves_riasztas": {
+          "fix": 0,
+          "iso_alap": 1,
+          "ewma": 0
+        }
+      },
+      "M05": {
+        "fogadott": 3429,
+        "elveszett": 0,
+        "ervenytelen_ertek": 0,
+        "t_leallas_s": 2057400.0,
+        "elorejelzes_h": {
+          "fix": 51.17,
+          "iso_alap": 64.83,
+          "ewma": 76.0
+        },
+        "teves_riasztas": {
+          "fix": 0,
+          "iso_alap": 0,
+          "ewma": 0
+        }
+      },
+      "M06": {
+        "fogadott": 2240,
+        "elveszett": 0,
+        "ervenytelen_ertek": 0,
+        "t_leallas_s": 1344000.0,
+        "elorejelzes_h": {
+          "fix": 22.0,
+          "iso_alap": 24.67,
+          "ewma": 16.33
+        },
+        "teves_riasztas": {
+          "fix": 1,
+          "iso_alap": 0,
+          "ewma": 0
+        }
+      }
+    },
+    "referencia": {
+      "referencia_esemeny": 32,
+      "feliratkozo_esemeny": 32,
+      "csak_referenciaban": [],
+      "csak_feliratkozonal": [],
+      "egyezik": true
+    },
+    "esemenyek": [
+      {
+        "gep": "?",
+        "esemeny": "SEMAHIBA",
+        "t_sim_s": "",
+        "reszlet": "nem JSON: Expecting value: line 1 column 1 (char 0)"
+      },
+      {
+        "gep": "?",
+        "esemeny": "SEMAHIBA",
+        "t_sim_s": "",
+        "reszlet": "hiányzó mező: t_sim_s; hiányzó mező: t_pub_ns; hiányzó mező: egyseg; hiányzó mező: sav_hz; hiányzó mező: fs_hz; hiányzó mező: periodus_s; hiányzó mező: U95; hiányzó mező: allapot"
+      },
+      {
+        "gep": "?",
+        "esemeny": "SEMAHIBA",
+        "t_sim_s": "",
+        "reszlet": "OK állapotban érvénytelen érték"
+      },
+      {
+        "gep": "M03",
+        "esemeny": "ERZEKELO_HIBA",
+        "t_sim_s": "1036800.0",
+        "reszlet": ""
+      },
+      {
+        "gep": "M03",
+        "esemeny": "ERZEKELO_RENDBEN",
+        "t_sim_s": "1080000.0",
+        "reszlet": ""
+      },
+      {
+        "gep": "M04",
+        "esemeny": "ADATKIESES",
+        "t_sim_s": "1295400.0",
+        "reszlet": "0.1 s óta nincs adat"
+      },
+      {
+        "gep": "M04",
+        "esemeny": "HELYREALLT",
+        "t_sim_s": "1382400.0",
+        "reszlet": "kimaradt minták: 144"
+      }
+    ]
+  },
+  "D_terheles": {
+    "D_q0_100": {
+      "qos": 0,
+      "uzenet_per_s": 100,
+      "kesleltetes_ms": {
+        "p50": 0.6469499999999999,
+        "p95": 0.9299199999999999,
+        "p99": 1.1297179999999996,
+        "max": 10.8377,
+        "atlag": 0.657816825
+      },
+      "fogadott": 4000,
+      "elveszett": 0
+    },
+    "D_q0_1000": {
+      "qos": 0,
+      "uzenet_per_s": 1000,
+      "kesleltetes_ms": {
+        "p50": 0.5184,
+        "p95": 0.774805,
+        "p99": 0.9852619999999985,
+        "max": 10.0215,
+        "atlag": 0.52476455
+      },
+      "fogadott": 4000,
+      "elveszett": 0
+    },
+    "D_q0_5000": {
+      "qos": 0,
+      "uzenet_per_s": 5000,
+      "kesleltetes_ms": {
+        "p50": 17.300649999999997,
+        "p95": 34.206739999999996,
+        "p99": 36.720217,
+        "max": 37.4439,
+        "atlag": 18.045226025
+      },
+      "fogadott": 4000,
+      "elveszett": 0
+    },
+    "D_q0_20000": {
+      "qos": 0,
+      "uzenet_per_s": 20000,
+      "kesleltetes_ms": {
+        "p50": 251.7269,
+        "p95": 368.61393499999997,
+        "p99": 379.216705,
+        "max": 381.3107,
+        "atlag": 231.67392895000003
+      },
+      "fogadott": 4000,
+      "elveszett": 0
+    },
+    "D_q1_100": {
+      "qos": 1,
+      "uzenet_per_s": 100,
+      "kesleltetes_ms": {
+        "p50": 0.71315,
+        "p95": 1.0934699999999995,
+        "p99": 1.2944369999999992,
+        "max": 11.9281,
+        "atlag": 0.70745945
+      },
+      "fogadott": 4000,
+      "elveszett": 0
+    },
+    "D_q1_1000": {
+      "qos": 1,
+      "uzenet_per_s": 1000,
+      "kesleltetes_ms": {
+        "p50": 0.65185,
+        "p95": 0.90881,
+        "p99": 1.134141999999999,
+        "max": 8.6095,
+        "atlag": 0.6122562749999999
+      },
+      "fogadott": 4000,
+      "elveszett": 0
+    },
+    "D_q1_5000": {
+      "qos": 1,
+      "uzenet_per_s": 5000,
+      "kesleltetes_ms": {
+        "p50": 105.67295,
+        "p95": 179.76706499999997,
+        "p99": 181.26333,
+        "max": 182.0789,
+        "atlag": 107.619559975
+      },
+      "fogadott": 4000,
+      "elveszett": 0
+    },
+    "D_q1_20000": {
+      "qos": 1,
+      "uzenet_per_s": 20000,
+      "kesleltetes_ms": {
+        "p50": 459.6459,
+        "p95": 836.04442,
+        "p99": 857.4147379999999,
+        "max": 863.1168,
+        "atlag": 461.50585797499997
+      },
+      "fogadott": 4000,
+      "elveszett": 0
+    }
+  }
+}

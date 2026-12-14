@@ -1,0 +1,105 @@
+{
+  "parameterek": {
+    "fix": 2.8,
+    "iso_alap": 0.7,
+    "ewma": 40.0
+  },
+  "qos": 0,
+  "semahibak": 0,
+  "fogadott": 4000,
+  "elveszett": 0,
+  "kesleltetes_ms": {
+    "p50": 0.6469499999999999,
+    "p95": 0.9299199999999999,
+    "p99": 1.1297179999999996,
+    "max": 10.8377,
+    "atlag": 0.657816825
+  },
+  "feldolgozas_ms": {
+    "p50": NaN,
+    "p99": NaN,
+    "max": NaN
+  },
+  "gepek": {
+    "M01": {
+      "fogadott": 800,
+      "elveszett": 0,
+      "ervenytelen_ertek": 0,
+      "t_leallas_s": null,
+      "elorejelzes_h": {
+        "fix": null,
+        "iso_alap": null,
+        "ewma": null
+      },
+      "teves_riasztas": {
+        "fix": 0,
+        "iso_alap": 0,
+        "ewma": 0
+      }
+    },
+    "M02": {
+      "fogadott": 800,
+      "elveszett": 0,
+      "ervenytelen_ertek": 0,
+      "t_leallas_s": null,
+      "elorejelzes_h": {
+        "fix": null,
+        "iso_alap": null,
+        "ewma": null
+      },
+      "teves_riasztas": {
+        "fix": 0,
+        "iso_alap": 0,
+        "ewma": 0
+      }
+    },
+    "M03": {
+      "fogadott": 800,
+      "elveszett": 0,
+      "ervenytelen_ertek": 0,
+      "t_leallas_s": null,
+      "elorejelzes_h": {
+        "fix": null,
+        "iso_alap": null,
+        "ewma": null
+      },
+      "teves_riasztas": {
+        "fix": 0,
+        "iso_alap": 0,
+        "ewma": 0
+      }
+    },
+    "M04": {
+      "fogadott": 800,
+      "elveszett": 0,
+      "ervenytelen_ertek": 0,
+      "t_leallas_s": null,
+      "elorejelzes_h": {
+        "fix": null,
+        "iso_alap": null,
+        "ewma": null
+      },
+      "teves_riasztas": {
+        "fix": 0,
+        "iso_alap": 0,
+        "ewma": 0
+      }
+    },
+    "M05": {
+      "fogadott": 800,
+      "elveszett": 0,
+      "ervenytelen_ertek": 0,
+      "t_leallas_s": null,
+      "elorejelzes_h": {
+        "fix": null,
+        "iso_alap": null,
+        "ewma": null
+      },
+      "teves_riasztas": {
+        "fix": 0,
+        "iso_alap": 0,
+        "ewma": 0
+      }
+    }
+  }
+}

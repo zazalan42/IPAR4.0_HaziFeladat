@@ -1,0 +1,5 @@
+C:\Users\zazalan\Desktop\IPAR4.0\kod\.venv\Lib\site-packages\numpy\lib\_nanfunctions_impl.py:1396: RuntimeWarning: All-NaN slice encountered
+  return _nanquantile_unchecked(
+C:\Users\zazalan\Desktop\IPAR4.0\kod\feliratkozo.py:219: RuntimeWarning: All-NaN slice encountered
+  "max": float(np.nanmax(feld))},
+{"fogadott": 4000, "elveszett": 0, "semahibak": 0, "kesleltetes_ms": {"p50": 0.6469499999999999, "p95": 0.9299199999999999, "p99": 1.1297179999999996, "max": 10.8377, "atlag": 0.657816825}}

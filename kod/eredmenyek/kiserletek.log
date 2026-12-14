@@ -1,0 +1,14 @@
+[A_alap] {"statisztika": {"kuldott": 19825, "vesztes": 0, "kieses": 0, "erzekelo_hiba": 0}, "lepesek": 3965, "eltelt_s": 19.82}
+[B_vesztes] {"statisztika": {"kuldott": 18842, "vesztes": 983, "kieses": 0, "erzekelo_hiba": 0}, "lepesek": 3965, "eltelt_s": 19.82}
+[C_hibainjektalas] {"statisztika": {"kuldott": 19681, "vesztes": 0, "kieses": 144, "erzekelo_hiba": 72}, "lepesek": 3965, "eltelt_s": 79.28}
+[D_q0_100] {"statisztika": {"kuldott": 4000, "vesztes": 0, "kieses": 0, "erzekelo_hiba": 0}, "lepesek": 800, "eltelt_s": 39.95}
+[D_q0_1000] {"statisztika": {"kuldott": 4000, "vesztes": 0, "kieses": 0, "erzekelo_hiba": 0}, "lepesek": 800, "eltelt_s": 4.0}
+[D_q0_5000] {"statisztika": {"kuldott": 4000, "vesztes": 0, "kieses": 0, "erzekelo_hiba": 0}, "lepesek": 800, "eltelt_s": 0.8}
+[D_q0_20000] {"statisztika": {"kuldott": 4000, "vesztes": 0, "kieses": 0, "erzekelo_hiba": 0}, "lepesek": 800, "eltelt_s": 0.34}
+[D_q1_100] {"statisztika": {"kuldott": 4000, "vesztes": 0, "kieses": 0, "erzekelo_hiba": 0}, "lepesek": 800, "eltelt_s": 39.95}
+[D_q1_1000] {"statisztika": {"kuldott": 4000, "vesztes": 0, "kieses": 0, "erzekelo_hiba": 0}, "lepesek": 800, "eltelt_s": 4.0}
+[D_q1_5000] {"statisztika": {"kuldott": 4000, "vesztes": 0, "kieses": 0, "erzekelo_hiba": 0}, "lepesek": 800, "eltelt_s": 0.8}
+[D_q1_20000] {"statisztika": {"kuldott": 4000, "vesztes": 0, "kieses": 0, "erzekelo_hiba": 0}, "lepesek": 800, "eltelt_s": 0.2}
+A_alap referencia egyezik: True
+B_vesztes referencia egyezik: True
+C_hibainjektalas referencia egyezik: True
